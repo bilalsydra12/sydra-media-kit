@@ -148,9 +148,9 @@ section{padding:96px 0}
   <div class="wrap">
     <div class="ph"><div class="archwrap"><div class="arch"><img src="img/sofa.jpg" alt="Sydra Bukhari seated on a green sofa in a navy outfit" style="object-position:50% 40%" loading="lazy"></div></div></div>
     <div>
-      <div class="big"><div class="n" data-s="followers"></div><div class="caps">Instagram followers</div></div>
-      <div class="ledger" id="ledger"></div>
-      <p class="asof">From Instagram Insights, updated <span data-s="asof"></span></p>
+      <div class="big"><div class="n" data-s="followers">20.4K</div><div class="caps">Instagram followers</div></div>
+      <div class="ledger" id="ledger"><div><span class="k">Views, last 30 days</span><span class="d"></span><span class="v">6.5M</span></div><div><span class="k">Accounts reached, 30 days</span><span class="d"></span><span class="v">2M</span></div><div><span class="k">Shares on a single Reel</span><span class="d"></span><span class="v">23.6K</span></div></div>
+      <p class="asof">From Instagram Insights, updated <span data-s="asof">15 December 2026</span></p>
     </div>
   </div>
 </section>
@@ -288,7 +288,7 @@ section{padding:96px 0}
 .foot{padding:34px 0;text-align:center}
 .foot p{font-style:italic;color:#CFC6B4;font-size:17px}
 </style>
-<footer class="foot g"><div class="wrap"><p>© 2026 Sydra Bukhari · Figures updated <span data-s="asof"></span></p></div></footer>
+<footer class="foot g"><div class="wrap"><p>© 2026 Sydra Bukhari · Figures updated <span data-s="asof">15 December 2026</span></p></div></footer>
 
 <script>
 {
@@ -303,7 +303,7 @@ const STATS={
   ]
 };
 for(const el of document.querySelectorAll('[data-s]')){const v=STATS[el.dataset.s];if(typeof v==='string')el.textContent=v}
-const led=document.getElementById('ledger');
+const led=document.getElementById('ledger');led.replaceChildren();
 for(const [k,v] of STATS.ledger){const d=document.createElement('div');const a=document.createElement('span');a.className='k';a.textContent=k;const b=document.createElement('span');b.className='d';const c=document.createElement('span');c.className='v';c.textContent=v;d.append(a,b,c);led.append(d)}
 const copy=document.getElementById('copy'),msg=document.getElementById('copied');
 copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('sydra.collabs@gmail.com');msg.textContent='Email copied.'}catch(e){msg.textContent='sydra.collabs@gmail.com'}});
